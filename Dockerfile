@@ -10,8 +10,8 @@ RUN apt-get update && apt-get upgrade -y \
 
 # Deps:
 WORKDIR /stale
-COPY ./Gemfile ./Gemfile.lock /stale/
-RUN bundle install
+COPY ./.ruby-version ./Gemfile ./Gemfile.lock /stale/
+RUN bundle config set --local frozen true && bundle install
 
 # Project files:
 COPY .triage-policies.yml /stale/

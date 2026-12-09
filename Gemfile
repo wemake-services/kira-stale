@@ -1,6 +1,6 @@
 source 'https://rubygems.org'
 
-ruby '4.0.9'
+ruby file: '.ruby-version'
 
 gem "gitlab-triage", "~> 1.60.0"
 gem "csv", "~> 3.3.7"
